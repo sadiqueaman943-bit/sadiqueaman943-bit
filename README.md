@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Md Sadique Aman 👋
 
-<!--
-**sadiqueaman943-bit/sadiqueaman943-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Electronics and Communication Engineering Student
 
-Here are some ideas to get you started:
+I am passionate about **Analog IC Design**, **CMOS Analog Circuits**, and **Semiconductor Engineering**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I am building a complete **Two-Stage CMOS Operational Amplifier** from scratch using LTspice while documenting every experiment on GitHub.
+
+---
+
+## 🔬 Current Project
+
+🚀 Two-Stage CMOS Operational Amplifier Design using LTspice
+
+Building every block from the transistor level:
+
+- ✅ NMOS Characteristics
+- ✅ NMOS Current Mirror
+- ✅ Differential Pair
+- ✅ Common Source Amplifier
+- ✅ PMOS Active Load
+- 🔄 More Analog Building Blocks Coming Soon
+
+---
+
+## 🛠️ Skills
+
+- LTspice
+- CMOS Analog Design
+- MOSFET Fundamentals
+- Current Mirrors
+- Differential Amplifiers
+- Git & GitHub
+
+---
+
+## 📚 Currently Learning
+
+- Analog CMOS Design
+- Small Signal Analysis
+- Operational Amplifier Design
+- Semiconductor Devices
+
+---
+
+## 🎯 Goal
+
+To become an Analog IC Design Engineer by building strong fundamentals in analog circuit design and creating practical projects.
+
+---
+
+## 📂 Featured Repository
+
+➡️ **Analog-IC-Projects**
+
+A collection of LTspice simulations, observations, interview questions, and documentation for Analog CMOS Design.
+
+---
+
+Thanks for visiting my profile! ⭐
