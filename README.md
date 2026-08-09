@@ -1,60 +1,51 @@
-# Hi, I'm Md Sadique Aman 👋
+# Hi, I'm Md Sadique Aman
 
-## 🎓 Electronics and Communication Engineering Student
+## Electronics and Communication Engineering Student
 
-I am passionate about **Analog IC Design**, **CMOS Analog Circuits**, and **Semiconductor Engineering**.
+I am interested in **Analog IC Design, CMOS Analog Circuits, and Semiconductor Engineering**.
 
-Currently, I am building a complete **Two-Stage CMOS Operational Amplifier** from scratch using LTspice while documenting every experiment on GitHub.
-
----
-
-## 🔬 Current Project
-
-🚀 Two-Stage CMOS Operational Amplifier Design using LTspice
-
-Building every block from the transistor level:
-
-- ✅ NMOS Characteristics
-- ✅ NMOS Current Mirror
-- ✅ Differential Pair
-- ✅ Common Source Amplifier
-- ✅ PMOS Active Load
-- 🔄 More Analog Building Blocks Coming Soon
+I enjoy learning electronics by designing and simulating circuits at the transistor level and documenting the process using LTspice, Git, and GitHub.
 
 ---
 
-## 🛠️ Skills
+## Focus Areas
+
+- Analog IC Design
+- CMOS Analog Circuits
+- Transistor-level Circuit Design
+- Differential Amplifiers
+- Current Mirrors
+- CMOS Amplifiers
+- Analog Circuit Simulation
+
+---
+
+## Tools
 
 - LTspice
-- CMOS Analog Design
-- MOSFET Fundamentals
-- Current Mirrors
-- Differential Amplifiers
-- Git & GitHub
+- Git
+- GitHub
 
 ---
 
-## 📚 Currently Learning
+## Projects
 
-- Analog CMOS Design
-- Small Signal Analysis
-- Operational Amplifier Design
-- Semiconductor Devices
+### Two-Stage CMOS Operational Amplifier
 
----
+Designed and simulated a two-stage CMOS operational amplifier by developing and integrating its individual transistor-level building blocks.
 
-## 🎯 Goal
-
-To become an Analog IC Design Engineer by building strong fundamentals in analog circuit design and creating practical projects.
+[View Project](Projects/Two_Stage_CMOS_OpAmp)
 
 ---
 
-## 📂 Featured Repository
+## Currently Learning
 
-➡️ **Analog-IC-Projects**
-
-A collection of LTspice simulations, observations, interview questions, and documentation for Analog CMOS Design.
+- Advanced Analog IC Design
+- Frequency Response and Stability
+- CMOS Amplifier Design
+- Circuit Optimization
+- Practical Analog Simulation
 
 ---
 
-Thanks for visiting my profile! ⭐
+I am building this repository as a record of my progression from fundamental CMOS building blocks toward complete analog IC designs.
