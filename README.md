@@ -34,7 +34,7 @@ I enjoy learning electronics by designing and simulating circuits at the transis
 
 Designed and simulated a two-stage CMOS operational amplifier by developing and integrating its individual transistor-level building blocks.
 
-[View Project](Projects/Two_Stage_CMOS_OpAmp)
+[View Two-Stage CMOS Op-Amp Project](https://github.com/sadiqueaman943-bit/Analog-IC-Projects/tree/main/Projects/Two_Stage_CMOS_OpAmp)
 
 ---
 
