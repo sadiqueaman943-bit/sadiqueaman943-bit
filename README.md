@@ -23,7 +23,6 @@ I enjoy learning electronics by designing and simulating circuits at the transis
 ## Tools
 
 - Cadence Virtuoso
-- Spectre
 - LTspice
 - Git
 - GitHub
